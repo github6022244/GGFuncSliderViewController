@@ -20,6 +20,7 @@
 #import "NSObject+QMUI.h"
 #import "QMUILog.h"
 #import "UIView+QMUI.h"
+#import "UIApplication+QMUI.h"
 
 NSNotificationName const QMUIAppSizeWillChangeNotification = @"QMUIAppSizeWillChangeNotification";
 NSString *const QMUIPrecedingAppSizeUserInfoKey = @"QMUIPrecedingAppSizeUserInfoKey";
@@ -62,7 +63,7 @@ QMUISynthesizeIdCopyProperty(qmui_prefersHomeIndicatorAutoHiddenBlock, setQmui_p
         OverrideImplementation([UIViewController class], @selector(viewWillTransitionToSize:withTransitionCoordinator:), ^id(__unsafe_unretained Class originClass, SEL originCMD, IMP (^originalIMPProvider)(void)) {
             return ^(UIViewController *selfObject, CGSize size, id<UIViewControllerTransitionCoordinator> coordinator) {
                 
-                if (selfObject == UIApplication.sharedApplication.delegate.window.rootViewController) {
+                if (selfObject == UIApplication.sharedApplication.qmui_delegateWindow.rootViewController) {
                     CGSize originalSize = selfObject.view.frame.size;
                     BOOL sizeChanged = !CGSizeEqualToSize(originalSize, size);
                     if (sizeChanged) {
@@ -93,27 +94,37 @@ QMUISynthesizeIdCopyProperty(qmui_prefersHomeIndicatorAutoHiddenBlock, setQmui_p
                         && !tabBar.hidden
                         && !selfObject.hidesBottomBarWhenPushed
                         && selfObject.isViewLoaded) {
-                        CGRect viewRectInTabBarController = [selfObject.view convertRect:selfObject.view.bounds toView:tabBarController.view];
-
-                        // 发现在 iOS 13.3 及以下，在 extendedLayoutIncludesOpaqueBars = YES 的情况下，理论上任何时候 vc.view 都应该撑满整个 tabBarController.view，但从没带 tabBar 的界面 pop 到带 tabBar 的界面过程中，navController.view.height 会被改得小一点，导致 safeAreaInsets.bottom 出现错误的中间值，引发 UIScrollView.contentInset 的错误变化，后续就算 contentInset 恢复正确，contentOffset 也无法恢复，所以这里直接过滤掉中间的错误值
-                        // （但无法保证每个场景下这样的值都是错的，或许某些少见的场景里，navController.view.height 就是不会铺满整个 tabBarController.view.height 呢？）
-                        // https://github.com/Tencent/QMUI_iOS/issues/934
-                        if (@available(iOS 13.4, *)) {
-                        } else {
-                            if ((
-                                 (!tabBar.translucent && selfObject.extendedLayoutIncludesOpaqueBars)
-                                 || tabBar.translucent
-                                 )
-                                && selfObject.edgesForExtendedLayout & UIRectEdgeBottom
-                                && !CGFloatEqualToFloat(CGRectGetHeight(viewRectInTabBarController), CGRectGetHeight(tabBarController.view.bounds))) {
-                                return;
-                            }
-                        }
-
                         // pop 转场动画过程中有些时候 tabBar 尚未被加到 view 层级树里，所以这里做个判断，避免出现 convertRect 警告
                         CGRect barRectInTabBarController = tabBar.window ? [tabBar convertRect:tabBar.bounds toView:tabBarController.view] : tabBar.frame;
-                        CGFloat correctInsetBottom = MAX(CGRectGetMaxY(viewRectInTabBarController) - CGRectGetMinY(barRectInTabBarController), 0);
-                        insets.bottom = correctInsetBottom;
+                        // 下面这套“以 tabBar 顶边修正 insets.bottom”的逻辑，前提是 tabBar 横向铺满容器且位于底部。
+                        // 但 tabBar 并不一定在底部：例如 tabBarAlignment 顶部对齐时位于顶部，iOS 27.1 竖向bar形态下停靠在 leading/trailing 竖向侧边栏
+                        // （此时 tabBar 占满整条侧边、minY 为 0，若继续修正会把 insets.bottom 污染成整个 view 的高度）。
+                        // 因此这里把 tabBar 转换到 tabBarController.view 坐标系下检测其位置，只有仍位于底部时才做修正，其余情况走系统原始逻辑。
+                        BOOL tabBarAtBottom = !CGRectIsEmpty(barRectInTabBarController)
+                        && CGRectGetWidth(barRectInTabBarController) >= CGRectGetWidth(tabBarController.view.bounds) * 0.8
+                        && CGRectGetMaxY(barRectInTabBarController) >= CGRectGetMaxY(tabBarController.view.bounds) - 1;
+                        
+                        if (tabBarAtBottom) {
+                            CGRect viewRectInTabBarController = [selfObject.view convertRect:selfObject.view.bounds toView:tabBarController.view];
+                            
+                            // 发现在 iOS 13.3 及以下，在 extendedLayoutIncludesOpaqueBars = YES 的情况下，理论上任何时候 vc.view 都应该撑满整个 tabBarController.view，但从没带 tabBar 的界面 pop 到带 tabBar 的界面过程中，navController.view.height 会被改得小一点，导致 safeAreaInsets.bottom 出现错误的中间值，引发 UIScrollView.contentInset 的错误变化，后续就算 contentInset 恢复正确，contentOffset 也无法恢复，所以这里直接过滤掉中间的错误值
+                            // （但无法保证每个场景下这样的值都是错的，或许某些少见的场景里，navController.view.height 就是不会铺满整个 tabBarController.view.height 呢？）
+                            // https://github.com/Tencent/QMUI_iOS/issues/934
+                            if (@available(iOS 13.4, *)) {
+                            } else {
+                                if ((
+                                     (!tabBar.translucent && selfObject.extendedLayoutIncludesOpaqueBars)
+                                     || tabBar.translucent
+                                     )
+                                    && selfObject.edgesForExtendedLayout & UIRectEdgeBottom
+                                    && !CGFloatEqualToFloat(CGRectGetHeight(viewRectInTabBarController), CGRectGetHeight(tabBarController.view.bounds))) {
+                                    return;
+                                }
+                            }
+                            
+                            CGFloat correctInsetBottom = MAX(CGRectGetMaxY(viewRectInTabBarController) - CGRectGetMinY(barRectInTabBarController), 0);
+                            insets.bottom = correctInsetBottom;
+                        }
                     }
 
                     // call super
@@ -245,12 +256,24 @@ static char kAssociatedObjectKey_visibleState;
 }
 
 - (UIViewController *)qmui_previousViewController {
+    UIViewController *previousViewController = nil;
     NSArray<UIViewController *> *viewControllers = self.navigationController.viewControllers;
     NSUInteger index = [viewControllers indexOfObject:self];
     if (index != NSNotFound && index > 0) {
-        return viewControllers[index - 1];
+        previousViewController = viewControllers[index - 1];
+        
+        // 系统 UINavigationController 的 popToViewController、popToRootViewController、setViewControllers 三种 pop 的方式都有一个共同的特点，假如此时有3个及以上的 vc 例如 [A,B,C]，从当前界面 pop 到非相邻的界面，例如C到A，执行完 pop 操作后立马访问 UINavigationController.viewControllers 预期应该得到 [A]，实际上会得到 [C,A]，过一会（nav.view layoutIfNeeded 之后）才变成正确的 [A]。同理，[A,B,C,D]时从 D pop 到 B，预期得到[A,B]，实际得到[D,A,B]，也即这种情况它总是会把当前界面塞到 viewControllers 数组里的第一个，这就导致这期间访问基于 viewControllers 数组实现的功能（例如 qmui_rootViewController、qmui_previousViewController），都可能出错，所以这里对上述情况做特殊保护。
+        // 如果 pop 操作时只有2个vc，则没这种问题。
+        if (self.navigationController.qmui_isPopping && self.navigationController.transitionCoordinator) {
+            id<UIViewControllerTransitionCoordinator> transitionCoordinator = self.navigationController.transitionCoordinator;
+            UIViewController *fromVc = [transitionCoordinator viewControllerForKey:UITransitionContextFromViewControllerKey];
+            UIViewController *toVc = [transitionCoordinator viewControllerForKey:UITransitionContextToViewControllerKey];
+            if (self == toVc && previousViewController == fromVc && index == 1) {
+                previousViewController = nil;
+            }
+        }
     }
-    return nil;
+    return previousViewController;
 }
 
 - (NSString *)qmui_previousViewControllerTitle {
@@ -575,7 +598,7 @@ QMUISynthesizeBOOLProperty(qmui_willAppearByInteractivePopGestureRecognizer, set
 @implementation QMUIHelper (ViewController)
 
 + (nullable UIViewController *)visibleViewController {
-    UIViewController *rootViewController = UIApplication.sharedApplication.delegate.window.rootViewController;
+    UIViewController *rootViewController = UIApplication.sharedApplication.qmui_delegateWindow.rootViewController;
     UIViewController *visibleViewController = [rootViewController qmui_visibleViewControllerIfExist];
     return visibleViewController;
 }

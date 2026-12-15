@@ -1,78 +1,87 @@
 PODS:
-  - GGFuncSliderViewController (0.2.2):
+  - GGFuncSliderViewController (0.2.3):
     - JXCategoryView
     - JXPagingView/Pager
+  - GGYYKit (1.0.1):
+    - GGYYKit/Core (= 1.0.1)
+    - GGYYKit/NoARC (= 1.0.1)
+  - GGYYKit/Core (1.0.1):
+    - GGYYKit/NoARC
+  - GGYYKit/NoARC (1.0.1)
   - JXCategoryView (1.6.8)
   - JXPagingView/Pager (2.1.3)
   - MJRefresh (3.7.9)
-  - QMUIKit (4.7.0):
-    - QMUIKit/QMUIComponents (= 4.7.0)
-    - QMUIKit/QMUICore (= 4.7.0)
-    - QMUIKit/QMUILog (= 4.7.0)
-    - QMUIKit/QMUIMainFrame (= 4.7.0)
-    - QMUIKit/QMUIResources (= 4.7.0)
-    - QMUIKit/QMUIWeakObjectContainer (= 4.7.0)
-  - QMUIKit/QMUIComponents (4.7.0):
-    - QMUIKit/QMUIComponents/NavigationBarTransition (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIAlertController (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIAnimation (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIAppearance (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIAssetLibrary (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIBadge (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIButton (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUICAAnimationExtension (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUICALayerExtension (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUICellHeightCache (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUICellHeightKeyCache (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUICellSizeKeyCache (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUICollectionViewPagingLayout (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIConsole (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIDialogViewController (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIEmotionInputManager (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIEmotionView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIEmptyView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIFloatLayoutView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIGridView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIImagePickerLibrary (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIImagePreviewView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIKeyboardManager (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUILabel (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUILogManagerViewController (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUILogWithConfigurationSupported (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIMarqueeLabel (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIModalPresentationViewController (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIMoreOperationController (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIMultipleDelegates (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUINavigationButton (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUINavigationTitleView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIOrderedDictionary (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIPieProgressView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIPopupContainerView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIPopupMenuView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIScrollAnimator (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUISearchBar (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUISearchController (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUISegmentedControl (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIStaticTableView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITableView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITableViewCell (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITableViewHeaderFooterView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITableViewProtocols (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITestView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITextField (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITextView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITheme (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUITips (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIToastView (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIToolbarButton (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIWindowSizeMonitor (= 4.7.0)
-    - QMUIKit/QMUIComponents/QMUIZoomImageView (= 4.7.0)
+  - QMUIKit (4.8.0):
+    - QMUIKit/QMUIComponents (= 4.8.0)
+    - QMUIKit/QMUICore (= 4.8.0)
+    - QMUIKit/QMUILog (= 4.8.0)
+    - QMUIKit/QMUIMainFrame (= 4.8.0)
+    - QMUIKit/QMUIResources (= 4.8.0)
+    - QMUIKit/QMUIWeakObjectContainer (= 4.8.0)
+  - QMUIKit/QMUIComponents (4.8.0):
+    - QMUIKit/QMUIComponents/NavigationBarTransition (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIAlertController (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIAnimation (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIAppearance (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIAssetLibrary (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIBadge (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIButton (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUICAAnimationExtension (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUICALayerExtension (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUICellHeightCache (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUICellHeightKeyCache (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUICellSizeKeyCache (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUICheckbox (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUICollectionViewPagingLayout (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIConsole (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIDialogViewController (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIEmotionInputManager (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIEmotionView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIEmptyView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIFloatLayoutView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIGridView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIImagePickerLibrary (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIImagePreviewView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIKeyboardManager (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUILabel (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUILayouter (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUILogManagerViewController (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUILogWithConfigurationSupported (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIMarqueeLabel (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIModalPresentationViewController (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIMoreOperationController (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIMultipleDelegates (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUINavigationButton (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUINavigationTitleView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIOrderedDictionary (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIPieProgressView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIPopupContainerView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIPopupMenuView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIScrollAnimator (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUISearchBar (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUISearchController (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUISegmentedControl (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUISheetPresentation (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIStaticTableView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITableView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITableViewCell (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITableViewHeaderFooterView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITableViewProtocols (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITestView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITextField (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITextView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITheme (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUITips (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIToastView (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIToolbarButton (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIWindowSizeMonitor (= 4.8.0)
+    - QMUIKit/QMUIComponents/QMUIZoomImageView (= 4.8.0)
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/NavigationBarTransition (4.7.0):
+  - QMUIKit/QMUIComponents/NavigationBarTransition (4.8.0):
     - QMUIKit/QMUIComponents/QMUINavigationTitleView
     - QMUIKit/QMUICore
     - QMUIKit/QMUIMainFrame
-  - QMUIKit/QMUIComponents/QMUIAlertController (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIAlertController (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUIComponents/QMUIKeyboardManager
@@ -80,36 +89,41 @@ PODS:
     - QMUIKit/QMUIComponents/QMUIModalPresentationViewController
     - QMUIKit/QMUIComponents/QMUITextField
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIAnimation (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIAnimation (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIAppearance (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIAppearance (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIAssetLibrary (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIAssetLibrary (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIBadge (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIBadge (4.8.0):
     - QMUIKit/QMUIComponents/QMUILabel
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIButton (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIButton (4.8.0):
+    - QMUIKit/QMUIComponents/QMUILayouter
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUICAAnimationExtension (4.7.0):
+  - QMUIKit/QMUIComponents/QMUICAAnimationExtension (4.8.0):
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUICALayerExtension (4.7.0):
+  - QMUIKit/QMUIComponents/QMUICALayerExtension (4.8.0):
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUICellHeightCache (4.7.0):
+  - QMUIKit/QMUIComponents/QMUICellHeightCache (4.8.0):
     - QMUIKit/QMUIComponents/QMUITableViewProtocols
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUICellHeightKeyCache (4.7.0):
+  - QMUIKit/QMUIComponents/QMUICellHeightKeyCache (4.8.0):
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUIComponents/QMUITableViewProtocols
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUICellSizeKeyCache (4.7.0):
+  - QMUIKit/QMUIComponents/QMUICellSizeKeyCache (4.8.0):
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUICollectionViewPagingLayout (4.7.0):
+  - QMUIKit/QMUIComponents/QMUICheckbox (4.8.0):
+    - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIConsole (4.7.0):
+    - QMUIKit/QMUIResources
+  - QMUIKit/QMUIComponents/QMUICollectionViewPagingLayout (4.8.0):
+    - QMUIKit/QMUICore
+  - QMUIKit/QMUIComponents/QMUIConsole (4.8.0):
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUIComponents/QMUICAAnimationExtension
     - QMUIKit/QMUIComponents/QMUICellHeightKeyCache
@@ -120,7 +134,7 @@ PODS:
     - QMUIKit/QMUIComponents/QMUITextView
     - QMUIKit/QMUICore
     - QMUIKit/QMUIResources
-  - QMUIKit/QMUIComponents/QMUIDialogViewController (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIDialogViewController (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUIComponents/QMUILabel
@@ -131,22 +145,22 @@ PODS:
     - QMUIKit/QMUIComponents/QMUITextField
     - QMUIKit/QMUICore
     - QMUIKit/QMUIMainFrame
-  - QMUIKit/QMUIComponents/QMUIEmotionInputManager (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIEmotionInputManager (4.8.0):
     - QMUIKit/QMUIComponents/QMUIEmotionView
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIEmotionView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIEmotionView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUICore
     - QMUIKit/QMUIResources
-  - QMUIKit/QMUIComponents/QMUIEmptyView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIEmptyView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIFloatLayoutView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIFloatLayoutView (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIGridView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIGridView (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIImagePickerLibrary (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIImagePickerLibrary (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAlertController
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIAssetLibrary
@@ -159,7 +173,7 @@ PODS:
     - QMUIKit/QMUICore
     - QMUIKit/QMUIMainFrame
     - QMUIKit/QMUIResources
-  - QMUIKit/QMUIComponents/QMUIImagePreviewView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIImagePreviewView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUIComponents/QMUICollectionViewPagingLayout
@@ -168,89 +182,101 @@ PODS:
     - QMUIKit/QMUIComponents/QMUIZoomImageView
     - QMUIKit/QMUICore
     - QMUIKit/QMUIMainFrame
-  - QMUIKit/QMUIComponents/QMUIKeyboardManager (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIKeyboardManager (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUILabel (4.7.0):
+  - QMUIKit/QMUIComponents/QMUILabel (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUILogManagerViewController (4.7.0):
+  - QMUIKit/QMUIComponents/QMUILayouter (4.8.0):
+    - QMUIKit/QMUICore
+  - QMUIKit/QMUIComponents/QMUILogManagerViewController (4.8.0):
     - QMUIKit/QMUIComponents/QMUIPopupMenuView
     - QMUIKit/QMUIComponents/QMUISearchController
     - QMUIKit/QMUIComponents/QMUIStaticTableView
     - QMUIKit/QMUIComponents/QMUITableView
     - QMUIKit/QMUICore
     - QMUIKit/QMUIMainFrame
-  - QMUIKit/QMUIComponents/QMUILogWithConfigurationSupported (4.7.0):
+  - QMUIKit/QMUIComponents/QMUILogWithConfigurationSupported (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIMarqueeLabel (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIMarqueeLabel (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIModalPresentationViewController (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIModalPresentationViewController (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIKeyboardManager
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIMoreOperationController (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIMoreOperationController (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUIComponents/QMUIModalPresentationViewController
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIMultipleDelegates (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIMultipleDelegates (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUINavigationButton (4.7.0):
+  - QMUIKit/QMUIComponents/QMUINavigationButton (4.8.0):
     - QMUIKit/QMUICore
     - QMUIKit/QMUIMainFrame
-  - QMUIKit/QMUIComponents/QMUINavigationTitleView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUINavigationTitleView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIOrderedDictionary (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIOrderedDictionary (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIPieProgressView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIPieProgressView (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIPopupContainerView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIPopupContainerView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAppearance
     - QMUIKit/QMUICore
     - QMUIKit/QMUIMainFrame
-  - QMUIKit/QMUIComponents/QMUIPopupMenuView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIPopupMenuView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIButton
+    - QMUIKit/QMUIComponents/QMUICheckbox
+    - QMUIKit/QMUIComponents/QMUILabel
+    - QMUIKit/QMUIComponents/QMUILayouter
     - QMUIKit/QMUIComponents/QMUIPopupContainerView
+    - QMUIKit/QMUIComponents/QMUITableView
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIScrollAnimator (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIScrollAnimator (4.8.0):
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUISearchBar (4.7.0):
+  - QMUIKit/QMUIComponents/QMUISearchBar (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUISearchController (4.7.0):
+  - QMUIKit/QMUIComponents/QMUISearchController (4.8.0):
     - QMUIKit/QMUIComponents/QMUIEmptyView
     - QMUIKit/QMUIComponents/QMUISearchBar
     - QMUIKit/QMUICore
     - QMUIKit/QMUIMainFrame
-  - QMUIKit/QMUIComponents/QMUISegmentedControl (4.7.0):
+  - QMUIKit/QMUIComponents/QMUISegmentedControl (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIStaticTableView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUISheetPresentation (4.8.0):
+    - QMUIKit/QMUIComponents/QMUIButton
+    - QMUIKit/QMUIComponents/QMUIMultipleDelegates
+    - QMUIKit/QMUIComponents/QMUINavigationButton
+    - QMUIKit/QMUICore
+    - QMUIKit/QMUIMainFrame
+  - QMUIKit/QMUIComponents/QMUIStaticTableView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUIComponents/QMUITableViewCell
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITableView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITableView (4.8.0):
     - QMUIKit/QMUIComponents/QMUITableViewProtocols
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITableViewCell (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITableViewCell (4.8.0):
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITableViewHeaderFooterView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITableViewHeaderFooterView (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITableViewProtocols (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITableViewProtocols (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITestView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITestView (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITextField (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITextField (4.8.0):
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITextView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITextView (4.8.0):
     - QMUIKit/QMUIComponents/QMUILabel
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITheme (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITheme (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAlertController
     - QMUIKit/QMUIComponents/QMUIBadge
     - QMUIKit/QMUIComponents/QMUIButton
@@ -268,29 +294,29 @@ PODS:
     - QMUIKit/QMUIComponents/QMUITextView
     - QMUIKit/QMUIComponents/QMUIToastView
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUITips (4.7.0):
+  - QMUIKit/QMUIComponents/QMUITips (4.8.0):
     - QMUIKit/QMUIComponents/QMUIToastView
     - QMUIKit/QMUICore
     - QMUIKit/QMUIResources
-  - QMUIKit/QMUIComponents/QMUIToastView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIToastView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIKeyboardManager
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIToolbarButton (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIToolbarButton (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIWindowSizeMonitor (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIWindowSizeMonitor (4.8.0):
     - QMUIKit/QMUICore
-  - QMUIKit/QMUIComponents/QMUIZoomImageView (4.7.0):
+  - QMUIKit/QMUIComponents/QMUIZoomImageView (4.8.0):
     - QMUIKit/QMUIComponents/QMUIAssetLibrary
     - QMUIKit/QMUIComponents/QMUIButton
     - QMUIKit/QMUIComponents/QMUIEmptyView
     - QMUIKit/QMUIComponents/QMUIPieProgressView
     - QMUIKit/QMUICore
     - QMUIKit/QMUIResources
-  - QMUIKit/QMUICore (4.7.0):
+  - QMUIKit/QMUICore (4.8.0):
     - QMUIKit/QMUILog
     - QMUIKit/QMUIWeakObjectContainer
-  - QMUIKit/QMUILog (4.7.0)
-  - QMUIKit/QMUIMainFrame (4.7.0):
+  - QMUIKit/QMUILog (4.8.0)
+  - QMUIKit/QMUIMainFrame (4.8.0):
     - QMUIKit/QMUIComponents/QMUIEmptyView
     - QMUIKit/QMUIComponents/QMUIKeyboardManager
     - QMUIKit/QMUIComponents/QMUIMultipleDelegates
@@ -299,36 +325,43 @@ PODS:
     - QMUIKit/QMUIComponents/QMUITableViewHeaderFooterView
     - QMUIKit/QMUICore
     - QMUIKit/QMUILog
-  - QMUIKit/QMUIResources (4.7.0)
-  - QMUIKit/QMUIWeakObjectContainer (4.7.0)
-  - YYText (1.0.7)
+  - QMUIKit/QMUIResources (4.8.0)
+  - QMUIKit/QMUIWeakObjectContainer (4.8.0)
 
 DEPENDENCIES:
   - GGFuncSliderViewController (from `../`)
+  - GGYYKit
   - MJRefresh
-  - QMUIKit (= 4.7.0)
-  - YYText
+  - QMUIKit (from `https://github.com/CloudlessMoon/QMUI_iOS.git`, branch `master`)
 
 SPEC REPOS:
   https://github.com/CocoaPods/Specs.git:
     - JXCategoryView
     - JXPagingView
     - MJRefresh
-    - QMUIKit
-    - YYText
+  https://github.com/github6022244/GGPodSpecs.git:
+    - GGYYKit
 
 EXTERNAL SOURCES:
   GGFuncSliderViewController:
     :path: "../"
+  QMUIKit:
+    :branch: master
+    :git: https://github.com/CloudlessMoon/QMUI_iOS.git
+
+CHECKOUT OPTIONS:
+  QMUIKit:
+    :commit: 6c2a91921d24e8fce03db137f726774187da00a3
+    :git: https://github.com/CloudlessMoon/QMUI_iOS.git
 
 SPEC CHECKSUMS:
-  GGFuncSliderViewController: a83b84e608594ae2a539f884de5b6ab15577a240
+  GGFuncSliderViewController: ad6659d1a717f27f713ffc243208dc3740e3d4c8
+  GGYYKit: f386483b30c6146297f04b979ed2cd99a486bac0
   JXCategoryView: 262d503acea0b1278c79a1c25b7332ffaef4d518
   JXPagingView: afdd2e9af09c90160dd232b970d603cc6e7ddd0e
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
-  QMUIKit: 2fc09ba9a31a44a4081916ed4c41467bac798821
-  YYText: 5c461d709e24d55a182d1441c41dc639a18a4849
+  QMUIKit: 525d066263f3b99eed6eca3ecdc0b0ab60df6a66
 
-PODFILE CHECKSUM: 53978789e253e4b73be6704848b01e411e2b2912
+PODFILE CHECKSUM: 46e227aa3b0daeed6a5dfbbe7a30157842eb7191
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0

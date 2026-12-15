@@ -10,7 +10,6 @@
 #import "GGSubViewController.h"
 #import <MJRefresh/MJRefresh.h>
 #import <QMUIKit.h>
-#import <YYText.h>
 
 @interface GGViewController ()
 
