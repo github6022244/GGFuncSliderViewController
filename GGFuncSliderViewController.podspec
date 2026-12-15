@@ -41,8 +41,8 @@ TODO: Add long description of the pod here.
   # s.dependency 'AFNetworking', '~> 2.3'
   
   #多控制器滑动
-  s.dependency 'JXPagingView/Pager'
-  s.dependency 'JXCategoryView'
+  s.dependency 'JXCategoryView', '~> 1.6.9'
+  s.dependency 'JXPagingView', '~> 2.1.5'
 #  s.dependency 'JXPagingView/Pager', '2.1.2'
 #  s.dependency 'JXCategoryView', '1.6.1'
 #  s.dependency 'QMUIKit'
