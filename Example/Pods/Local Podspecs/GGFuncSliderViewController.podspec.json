@@ -20,11 +20,14 @@
   },
   "source_files": "GGFuncSliderViewController/Classes/**/*",
   "dependencies": {
-    "JXPagingView/Pager": [],
-    "JXCategoryView": []
+    "JXCategoryView": [
+      "~> 1.6.9"
+    ],
+    "JXPagingView": [
+      "~> 2.1.5"
+    ]
   },
   "pod_target_xcconfig": {
-    "IPHONEOS_DEPLOYMENT_TARGET": "13.0",
     "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "i386"
   }
 }

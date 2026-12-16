@@ -15,6 +15,7 @@
 #import "JXPagerMainTableView.h"
 #import "JXPagerSmoothView.h"
 #import "JXPagerView.h"
+#import "JXRTLFlowLayout.h"
 
 FOUNDATION_EXPORT double JXPagingViewVersionNumber;
 FOUNDATION_EXPORT const unsigned char JXPagingViewVersionString[];

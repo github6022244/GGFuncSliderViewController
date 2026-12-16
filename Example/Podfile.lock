@@ -1,15 +1,19 @@
 PODS:
   - GGFuncSliderViewController (0.2.3):
-    - JXCategoryView
-    - JXPagingView/Pager
+    - JXCategoryView (~> 1.6.9)
+    - JXPagingView (~> 2.1.5)
   - GGYYKit (1.0.1):
     - GGYYKit/Core (= 1.0.1)
     - GGYYKit/NoARC (= 1.0.1)
   - GGYYKit/Core (1.0.1):
     - GGYYKit/NoARC
   - GGYYKit/NoARC (1.0.1)
-  - JXCategoryView (1.6.8)
-  - JXPagingView/Pager (2.1.3)
+  - JXCategoryView (1.6.9)
+  - JXPagingView (2.1.5):
+    - JXPagingView/Pager (= 2.1.5)
+    - JXPagingView/Paging (= 2.1.5)
+  - JXPagingView/Pager (2.1.5)
+  - JXPagingView/Paging (2.1.5)
   - MJRefresh (3.7.9)
   - QMUIKit (4.8.0):
     - QMUIKit/QMUIComponents (= 4.8.0)
@@ -336,11 +340,11 @@ DEPENDENCIES:
 
 SPEC REPOS:
   https://github.com/CocoaPods/Specs.git:
-    - JXCategoryView
-    - JXPagingView
     - MJRefresh
   https://github.com/github6022244/GGPodSpecs.git:
     - GGYYKit
+    - JXCategoryView
+    - JXPagingView
 
 EXTERNAL SOURCES:
   GGFuncSliderViewController:
@@ -355,13 +359,13 @@ CHECKOUT OPTIONS:
     :git: https://github.com/CloudlessMoon/QMUI_iOS.git
 
 SPEC CHECKSUMS:
-  GGFuncSliderViewController: ad6659d1a717f27f713ffc243208dc3740e3d4c8
+  GGFuncSliderViewController: c3c158bb0ca33274817e2cc8ae4917485ec5c68e
   GGYYKit: f386483b30c6146297f04b979ed2cd99a486bac0
-  JXCategoryView: 262d503acea0b1278c79a1c25b7332ffaef4d518
-  JXPagingView: afdd2e9af09c90160dd232b970d603cc6e7ddd0e
+  JXCategoryView: 0e5de51f12a99426ddc252c820c5b51b0dfde17f
+  JXPagingView: 0b0a18e63c16dd2352721b9eeabe53790fcd321a
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
   QMUIKit: 525d066263f3b99eed6eca3ecdc0b0ab60df6a66
 
-PODFILE CHECKSUM: 46e227aa3b0daeed6a5dfbbe7a30157842eb7191
+PODFILE CHECKSUM: b49c092a9f2afb5e53428288d40d0fb85cd7237e
 
 COCOAPODS: 1.17.0
