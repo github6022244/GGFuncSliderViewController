@@ -1,0 +1,1 @@
+../.././Indicator/IndicatorViews/JXCategoryIndicatorRainbowLineView.h

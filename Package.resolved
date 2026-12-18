@@ -1,0 +1,23 @@
+{
+  "pins" : [
+    {
+      "identity" : "jxcategoryview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/github6022244/JXCategoryView.git",
+      "state" : {
+        "revision" : "ccd1b57dd8dbf5839488eaff64639fe1a0344630",
+        "version" : "1.6.11"
+      }
+    },
+    {
+      "identity" : "jxpagingview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/github6022244/JXPagingView.git",
+      "state" : {
+        "revision" : "b34993319c0ac285b2aaeb00479d8b3d481bef4e",
+        "version" : "2.1.3"
+      }
+    }
+  ],
+  "version" : 2
+}

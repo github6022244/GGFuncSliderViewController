@@ -1,19 +1,17 @@
 PODS:
-  - GGFuncSliderViewController (0.2.3):
-    - JXCategoryView (~> 1.6.9)
-    - JXPagingView (~> 2.1.5)
+  - GGFuncSliderViewController (0.2.4):
+    - JXCategoryView (= 1.6.12)
+    - JXPagingView (= 2.1.4)
   - GGYYKit (1.0.1):
     - GGYYKit/Core (= 1.0.1)
     - GGYYKit/NoARC (= 1.0.1)
   - GGYYKit/Core (1.0.1):
     - GGYYKit/NoARC
   - GGYYKit/NoARC (1.0.1)
-  - JXCategoryView (1.6.9)
-  - JXPagingView (2.1.5):
-    - JXPagingView/Pager (= 2.1.5)
-    - JXPagingView/Paging (= 2.1.5)
-  - JXPagingView/Pager (2.1.5)
-  - JXPagingView/Paging (2.1.5)
+  - JXCategoryView (1.6.12)
+  - JXPagingView (2.1.4):
+    - JXPagingView/Pager (= 2.1.4)
+  - JXPagingView/Pager (2.1.4)
   - MJRefresh (3.7.9)
   - QMUIKit (4.8.0):
     - QMUIKit/QMUIComponents (= 4.8.0)
@@ -359,10 +357,10 @@ CHECKOUT OPTIONS:
     :git: https://github.com/CloudlessMoon/QMUI_iOS.git
 
 SPEC CHECKSUMS:
-  GGFuncSliderViewController: c3c158bb0ca33274817e2cc8ae4917485ec5c68e
+  GGFuncSliderViewController: 39d7b3872025144b5ae84e115dcbc2498f2236d6
   GGYYKit: f386483b30c6146297f04b979ed2cd99a486bac0
-  JXCategoryView: 0e5de51f12a99426ddc252c820c5b51b0dfde17f
-  JXPagingView: 0b0a18e63c16dd2352721b9eeabe53790fcd321a
+  JXCategoryView: 588459fb641a793efe7b33e41f04849fb00e36c1
+  JXPagingView: 1c3c3be8472f6c5fba23accefb431257706dacf5
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
   QMUIKit: 525d066263f3b99eed6eca3ecdc0b0ab60df6a66
 

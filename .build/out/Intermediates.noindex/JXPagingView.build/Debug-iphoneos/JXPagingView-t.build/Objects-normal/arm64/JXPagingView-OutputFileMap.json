@@ -1,0 +1,79 @@
+{
+  "" : {
+    "diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView-primary.dia",
+    "emit-module-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView-primary-emit-module.dia",
+    "pch" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView-primary.swiftdeps"
+  },
+  "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/checkouts/JXPagingView/JXPagingView/Classes/Source/JXPagingView/JXPagingListContainerView.swift" : {
+    "const-values" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListContainerView.swiftconstvalues",
+    "dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListContainerView.d",
+    "diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListContainerView.dia",
+    "index-unit-output-path" : "/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListContainerView.o",
+    "llvm-bc" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListContainerView.bc",
+    "object" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListContainerView.o",
+    "swift-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListContainerView.swiftdeps",
+    "swiftmodule" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListContainerView~partial.swiftmodule"
+  },
+  "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/checkouts/JXPagingView/JXPagingView/Classes/Source/JXPagingView/JXPagingListRefreshView.swift" : {
+    "const-values" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListRefreshView.swiftconstvalues",
+    "dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListRefreshView.d",
+    "diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListRefreshView.dia",
+    "index-unit-output-path" : "/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListRefreshView.o",
+    "llvm-bc" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListRefreshView.bc",
+    "object" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListRefreshView.o",
+    "swift-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListRefreshView.swiftdeps",
+    "swiftmodule" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingListRefreshView~partial.swiftmodule"
+  },
+  "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/checkouts/JXPagingView/JXPagingView/Classes/Source/JXPagingView/JXPagingMainTableView.swift" : {
+    "const-values" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingMainTableView.swiftconstvalues",
+    "dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingMainTableView.d",
+    "diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingMainTableView.dia",
+    "index-unit-output-path" : "/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingMainTableView.o",
+    "llvm-bc" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingMainTableView.bc",
+    "object" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingMainTableView.o",
+    "swift-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingMainTableView.swiftdeps",
+    "swiftmodule" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingMainTableView~partial.swiftmodule"
+  },
+  "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/checkouts/JXPagingView/JXPagingView/Classes/Source/JXPagingView/JXPagingSmoothView.swift" : {
+    "const-values" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingSmoothView.swiftconstvalues",
+    "dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingSmoothView.d",
+    "diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingSmoothView.dia",
+    "index-unit-output-path" : "/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingSmoothView.o",
+    "llvm-bc" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingSmoothView.bc",
+    "object" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingSmoothView.o",
+    "swift-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingSmoothView.swiftdeps",
+    "swiftmodule" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingSmoothView~partial.swiftmodule"
+  },
+  "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/checkouts/JXPagingView/JXPagingView/Classes/Source/JXPagingView/JXPagingView.swift" : {
+    "const-values" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView.swiftconstvalues",
+    "dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView.d",
+    "diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView.dia",
+    "index-unit-output-path" : "/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView.o",
+    "llvm-bc" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView.bc",
+    "object" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView.o",
+    "swift-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView.swiftdeps",
+    "swiftmodule" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXPagingView~partial.swiftmodule"
+  },
+  "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/checkouts/JXPagingView/JXPagingView/Classes/Source/JXPagingView/JXRTLFlowLayout.swift" : {
+    "const-values" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXRTLFlowLayout.swiftconstvalues",
+    "dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXRTLFlowLayout.d",
+    "diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXRTLFlowLayout.dia",
+    "index-unit-output-path" : "/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXRTLFlowLayout.o",
+    "llvm-bc" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXRTLFlowLayout.bc",
+    "object" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXRTLFlowLayout.o",
+    "swift-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXRTLFlowLayout.swiftdeps",
+    "swiftmodule" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/JXRTLFlowLayout~partial.swiftmodule"
+  },
+  "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "const-values" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/resource_bundle_accessor.swiftconstvalues",
+    "dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/resource_bundle_accessor.d",
+    "diagnostics" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/resource_bundle_accessor.dia",
+    "index-unit-output-path" : "/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "llvm-bc" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/resource_bundle_accessor.bc",
+    "object" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "swift-dependencies" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/resource_bundle_accessor.swiftdeps",
+    "swiftmodule" : "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/JXPagingView.build/Debug-iphoneos/JXPagingView-t.build/Objects-normal/arm64/resource_bundle_accessor~partial.swiftmodule"
+  }
+}

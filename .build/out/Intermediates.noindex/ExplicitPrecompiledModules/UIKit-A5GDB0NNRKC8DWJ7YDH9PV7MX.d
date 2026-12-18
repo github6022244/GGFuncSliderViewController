@@ -1,0 +1,26 @@
+moduledependenciestarget: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/SDKSettings.json \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-BRTL73XOR32TYHQ1UK8KA4NAM.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreFoundation.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/UIUtilities-BU1BAHF35LBZQBXHG5IY2GK4.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/SubFrameworks/UIUtilities.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-7TJ81K9JUI49KI7YM66VOBPQM.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreGraphics.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-B12I8O2TCHEMHWLRUXE4QVJ65.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreText.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-DI32GQBXX2ZPGT69MNT19OYHA.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreImage.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-3S0IVERS2K6OR190LK86UO7G7.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/QuartzCore.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/CoreLocation-46REFL2W8MI5ODFGWENXWBB0M.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreLocation.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/CoreMotion-18Y8LJ2J5TU6TIYUB35HL9PBA.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreMotion.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-80TXR1172TKX1HJ98LGCWET25.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/Symbols.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/FileProvider-3LHY42D26ZZBC9BAGISM9WE8J.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/FileProvider.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-C3OM0V1HXILRAAKWGTN36KRSI.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/UserNotifications.framework/Modules/module.modulemap

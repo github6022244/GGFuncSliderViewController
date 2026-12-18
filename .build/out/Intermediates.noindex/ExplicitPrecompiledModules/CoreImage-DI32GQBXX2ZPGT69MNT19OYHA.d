@@ -1,0 +1,19 @@
+moduledependenciestarget: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/SDKSettings.json \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation1-1EMN4XVYF9BHXV5V7L6P7NJ37.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-5QBDBOEJJQQ4D7POZ5WQ3EGCS.pcm \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-BT0A80EGLA8DCFQA5T5IIFYZN.pcm \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-7TJ81K9JUI49KI7YM66VOBPQM.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/usr/include/ObjectiveC.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreGraphics.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-BRTL73XOR32TYHQ1UK8KA4NAM.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-BUMO1U9SPW5MZTWKLLA4MRYB2.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/IOSurface.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/OpenGLES.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/Metal.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreVideo.framework/Modules/module.modulemap \
+  /Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/out/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-3CN5PTIECCPB3NJV5AWIZP0FK.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/ImageIO.framework/Modules/module.modulemap

@@ -1,6 +1,6 @@
 {
   "name": "GGFuncSliderViewController",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "summary": "iOS 基于 JXCategoryView 封装的分类栏控制器",
   "description": "TODO: Add long description of the pod here.",
   "homepage": "https://github.com/github6022244/GGFuncSliderViewController",
@@ -13,7 +13,7 @@
   },
   "source": {
     "git": "https://github.com/github6022244/GGFuncSliderViewController.git",
-    "tag": "0.2.3"
+    "tag": "0.2.4"
   },
   "platforms": {
     "ios": "15.0"
@@ -21,10 +21,10 @@
   "source_files": "GGFuncSliderViewController/Classes/**/*",
   "dependencies": {
     "JXCategoryView": [
-      "~> 1.6.9"
+      "1.6.12"
     ],
     "JXPagingView": [
-      "~> 2.1.5"
+      "2.1.4"
     ]
   },
   "pod_target_xcconfig": {

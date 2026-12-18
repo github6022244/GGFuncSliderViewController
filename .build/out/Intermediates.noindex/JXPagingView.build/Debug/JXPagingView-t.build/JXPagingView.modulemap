@@ -1,0 +1,4 @@
+module JXPagingView {
+header "JXPagingView-Swift.h"
+export *
+}

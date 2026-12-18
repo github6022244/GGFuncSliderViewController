@@ -1,0 +1,23 @@
+Target dependency graph (9 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'GGFuncSliderViewController-product' in project 'GGFuncSliderViewController'
+➜ Explicit dependency on target 'GGFuncSliderViewController' in project 'GGFuncSliderViewController'
+Target 'GGFuncSliderViewController-product' in project 'GGFuncSliderViewController'
+➜ Explicit dependency on target 'GGFuncSliderViewController' in project 'GGFuncSliderViewController'
+➜ Explicit dependency on target 'JXCategoryView-product' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXPagingView-product' in project 'JXPagingView'
+Target 'GGFuncSliderViewController' in project 'GGFuncSliderViewController'
+➜ Explicit dependency on target 'JXCategoryView-product' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXPagingView-product' in project 'JXPagingView'
+Target 'JXPagingView-product' in project 'JXPagingView'
+➜ Explicit dependency on target 'JXPagingView' in project 'JXPagingView'
+➜ Explicit dependency on target 'JXPagingView_JXPagingView' in project 'JXPagingView'
+Target 'JXPagingView' in project 'JXPagingView'
+➜ Explicit dependency on target 'JXPagingView_JXPagingView' in project 'JXPagingView'
+Target 'JXPagingView_JXPagingView' in project 'JXPagingView' (no dependencies)
+Target 'JXCategoryView-product' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXCategoryView' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXCategoryView_JXCategoryView' in project 'JXCategoryView'
+Target 'JXCategoryView' in project 'JXCategoryView'
+➜ Explicit dependency on target 'JXCategoryView_JXCategoryView' in project 'JXCategoryView'
+Target 'JXCategoryView_JXCategoryView' in project 'JXCategoryView' (no dependencies)

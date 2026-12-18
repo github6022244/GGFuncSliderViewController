@@ -1,0 +1,4 @@
+module JXCategoryView {
+umbrella header "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/.build/checkouts/JXCategoryView/JXCategoryView/Classes/Sources/include/JXCategoryView/JXCategoryView.h"
+export *
+}

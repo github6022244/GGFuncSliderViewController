@@ -1,0 +1,4 @@
+module GGFuncSliderViewController {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/GGFuncSliderViewController/GGFuncSliderViewController/Classes"
+export *
+}
